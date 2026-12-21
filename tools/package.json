@@ -1,0 +1,8 @@
+{
+  "name": "ultimate-3d-icon-library-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build tools: regenerates icon files (SVG/PNG/WebP) and the JSON database from the icon engine.",
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "@resvg/resvg-js": "^2.6.2", "sharp": "^0.33.5" }
+}

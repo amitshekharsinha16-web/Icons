@@ -1,0 +1,39 @@
+/* =========================================================
+   Responsive rules (mobile, tablet, desktop)
+   ========================================================= */
+@media (max-width: 1199.98px) {
+  .gallery-wrap { grid-template-columns: 240px 1fr; }
+}
+@media (max-width: 991.98px) {
+  .gallery-wrap { grid-template-columns: 1fr; }
+  .sidebar.desktop-only { display: none; }
+  .hero { padding: 56px 0 64px; }
+  .hero-art { max-width: 340px; margin: 40px auto 0; }
+  .uil-nav .nav-search input { min-width: 0; width: 100%; }
+  .uil-nav .navbar-collapse { padding: 12px 0; }
+  .toolbar { top: 64px; }
+}
+@media (max-width: 767.98px) {
+  .section { padding: 44px 0; }
+  .hero-search .form-control { height: 56px; padding-right: 110px; font-size: 1rem; }
+  .hero-search .btn { padding: 0 16px; }
+  .hero-stats { gap: 18px; }
+  .hero-stats .num { font-size: 1.4rem; }
+  .style-pick { grid-template-columns: repeat(4, 1fr); }
+  .pack-card .pack-icons { grid-template-columns: repeat(6, 1fr); }
+  .toolbar { position: static; }
+}
+@media (max-width: 575.98px) {
+  .icon-grid { --size: 72px; }
+  .icon-card { padding: 10px 8px; }
+  .icon-name { font-size: .85rem; }
+  .icon-actions .btn { padding: .25rem .4rem; font-size: .78rem; }
+  .icon-fav { width: 28px; height: 28px; top: 6px; right: 6px; }
+  .hero-search .btn span { display: none; }
+}
+@media (min-width: 1400px) {
+  .container-wide { max-width: 1440px; }
+}
+@media print {
+  .uil-nav, .uil-footer, .toolbar, .sidebar, .back-top { display: none !important; }
+}

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usage Guide & License – Ultimate 3D Icon Library</title>
+<meta name="description" content="How to use the icons in Visual Studio 2010 WPF C#, ASP.NET C#, WinForms and HTML/Bootstrap, plus license details.">
+<meta name="author" content="Amit Shekhar Sinha - Amrit Tech Soft Pvt Ltd">
+<meta name="theme-color" content="#0B1530">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Usage Guide & License – Ultimate 3D Icon Library">
+<meta property="og:description" content="How to use the icons in Visual Studio 2010 WPF C#, ASP.NET C#, WinForms and HTML/Bootstrap, plus license details.">
+<meta property="og:image" content="assets/images/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('uil.prefs')||'{}');document.documentElement.setAttribute('data-bs-theme',p.theme||'dark');}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/dark-mode.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="about">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-lg uil-nav" aria-label="Main navigation">
+  <div class="container container-wide">
+    <a class="navbar-brand" href="index.html"><img src="assets/images/logo.svg" alt="" width="38" height="38"><span>Ultimate 3D Icons<small>ICON LIBRARY</small></span></a>
+    <div class="d-flex align-items-center gap-2 order-lg-3">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light / dark mode"><i class="bi bi-moon-stars"></i></button>
+      <button class="navbar-toggler theme-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list"></i></button>
+    </div>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-lg-3 gap-lg-1">
+        <li class="nav-item"><a class="nav-link" data-nav="home" href="index.html"><i class="bi bi-house"></i> Home</a></li>
+        <li class="nav-item"><a class="nav-link" data-nav="gallery" href="categories.html"><i class="bi bi-grid-3x3-gap"></i> Icons</a></li>
+        <li class="nav-item"><a class="nav-link" data-nav="favorites" href="favorites.html"><i class="bi bi-heart"></i> Favorites <span class="badge rounded-pill bg-danger fav-count d-none" data-fav-count>0</span></a></li>
+        <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html"><i class="bi bi-journal-code"></i> Usage &amp; About</a></li>
+      </ul>
+      <form class="nav-search ms-lg-auto me-lg-2 my-2 my-lg-0" action="categories.html" method="get" role="search">
+        <i class="bi bi-search"></i><input class="form-control" type="search" name="q" placeholder="Search icons…" aria-label="Search icons">
+      </form>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="page-head"><div class="container container-wide">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Usage & About</li></ol></nav>
+  <h1>Usage Guide &amp; About</h1><p>How to use these icons in WPF C#, ASP.NET C#, Windows Forms and HTML / Bootstrap projects &ndash; plus license and honest facts about the library.</p>
+</div></section>
+<div class="container container-wide py-4 prose">
+  <div class="row g-3 mb-4" id="aboutStats"></div>
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <h2 id="what">What this library is</h2>
+      <p>Ultimate 3D Icon Library is a personal, static icon resource centre. Every icon was drawn from scratch as a vector design by the built-in icon engine (<code>assets/js/icon-engine.js</code>), so there are no copied third-party icon packs. Each icon can be rendered in 12 3D material styles (Clay, Glossy, Glass, Neon, Metallic and more) and as 2 normal styles (Flat and Line) and exported as SVG, PNG from 16&nbsp;px to 1024&nbsp;px, WebP and multi-size ICO &ndash; directly in your browser.</p>
+      <h2 id="honest">Honest numbers</h2>
+      <ul>
+        <li>The icon count shown everywhere is the real number of <b>unique</b> icons in <code>data/icons.json</code>. Style variations are counted separately and are never presented as extra icons.</li>
+        <li>&ldquo;Most Downloaded&rdquo; and download counts are <b>your own</b> downloads in this browser &ndash; a static GitHub Pages site has no server to count everyone&rsquo;s downloads.</li>
+        <li>&ldquo;Trending&rdquo; and &ldquo;Popular&rdquo; are editor&rsquo;s picks set in the database (<code>featured</code> and <code>popularity</code> fields).</li>
+        <li>Brand logos (WhatsApp, GitHub, Facebook, Microsoft, etc.) are trademarks and are <b>not</b> included. Technology and operating-system badges (HTML, C#, SQL, Windows, Android, macOS, iOS) are generic designs with text labels, not the official logos; the Linux icon is an original penguin drawing. Use each brand&rsquo;s official press kit if you need their exact logo.</li>
+        <li><b>3D vs normal icons:</b> every icon exists as 3D (12 styles) and as a normal icon (Flat, Line). Flat and Line files are also stored ready-made in <code>assets/icons/&lt;category&gt;/flat/</code> and <code>/line/</code>.</li>
+      </ul>
+
+      <h2 id="wpf">Visual Studio 2010 &ndash; WPF C#</h2>
+      <ol>
+        <li>Open an icon, choose a size (e.g. 64&nbsp;px) and download the <b>PNG</b>. For window / taskbar icons download the <b>ICO</b>.</li>
+        <li>In Solution Explorer: right-click the project &rarr; <i>Add &rarr; New Folder</i> &rarr; name it <code>Images</code>. Then <i>Add &rarr; Existing Item</i> and pick the PNG.</li>
+        <li>Select the PNG &rarr; Properties &rarr; <b>Build Action = Resource</b>.</li>
+        <li>Paste the XAML from the icon page, for example:</li>
+      </ol>
+<pre class="code-box"><code>&lt;Image Source="/Images/computer-64.png" Width="64" Height="64" Stretch="Uniform"
+       RenderOptions.BitmapScalingMode="HighQuality"/&gt;</code></pre>
+      <p>Resource Dictionary, pack URI (<code>pack://application:,,,/Images/computer-64.png</code>) and C# code-behind versions are on every icon page. All snippets target .NET Framework 3.5 / 4.0, which Visual Studio 2010 supports. WPF cannot show SVG files natively, so use PNG (or the ICO for <code>Window.Icon</code>).</p>
+
+      <h2 id="aspnet">ASP.NET C# (Web Forms)</h2>
+      <ol><li>Create an <code>Images</code> folder in your web project and copy the PNG (or SVG) into it.</li><li>Use the <code>asp:Image</code> / <code>asp:ImageButton</code> code from the icon page:</li></ol>
+<pre class="code-box"><code>&lt;asp:Image ID="imgComputer" runat="server" ImageUrl="~/Images/computer-64.png"
+    AlternateText="Computer" Width="64px" Height="64px" /&gt;</code></pre>
+      <p>Plain HTML, CSS-class and Bootstrap button / card snippets are provided too, so the same icons work in master pages and Bootstrap themes.</p>
+
+      <h2 id="winforms">Windows Forms C#</h2>
+      <p>Add the PNG to <i>Project &rarr; Properties &rarr; Resources</i> and use <code>pictureBox1.Image = Properties.Resources.computer_64;</code>. The ICO download contains 16, 24, 32, 48, 64, 128 and 256&nbsp;px frames (bitmap frames for the small sizes, so it also works with <code>new Icon(...)</code> in .NET 2.0&ndash;4.x).</p>
+
+      <h2 id="html">HTML, CSS &amp; Bootstrap websites</h2>
+      <p>Use the SVG for crisp icons at any size, or WebP / PNG. Inline SVG code uses unique IDs, so you can paste many icons into one page without conflicts.</p>
+
+      <h2 id="license">License</h2>
+      <p>The icon designs, the icon engine and the website code are released under the <b>MIT License</b> (see <code>LICENSE</code>): free for personal and commercial projects, client software and redistribution, as long as the copyright notice stays in the source. Bundled libraries keep their own licenses: Bootstrap and Bootstrap Icons (MIT) and JSZip (MIT / GPLv3 dual license, used here under MIT).</p>
+
+      <h2 id="deploy">Hosting on GitHub Pages</h2>
+      <p>Upload the whole folder to a GitHub repository, then <i>Settings &rarr; Pages &rarr; Deploy from a branch &rarr; main / (root)</i>. Your permanent address will be <code>https://&lt;your-username&gt;.github.io/&lt;repository-name&gt;/</code>. Full step-by-step instructions, and how to add new icons or categories, are in <code>README.md</code>.</p>
+    </div>
+    <div class="col-lg-4">
+      <div class="panel mb-4"><h3>Icons per category</h3><div class="table-responsive"><table class="table info-table mb-0"><thead><tr><th>Category</th><th>Folder</th><th class="text-end">Icons</th></tr></thead><tbody id="catTable"></tbody></table></div></div>
+      <div class="panel"><h3>Credits</h3><p class="small mb-1">Developed by <b>Amit Shekhar Sinha</b></p><p class="small mb-0">Amrit Tech Soft Pvt Ltd</p></div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="uil-footer">
+  <div class="container container-wide">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="brand"><img src="assets/images/logo.svg" alt="">Ultimate 3D Icon Library</div>
+        <p class="mt-3 small mb-0">Your personal icon resource centre: <b class="text-white" data-footer-count>…</b> original icons, each as 3D (12 styles) and normal flat / line icons, ready for HTML / Bootstrap websites, WPF C#, WinForms and ASP.NET C# projects. Free under the MIT license.</p>
+      </div>
+      <div class="col-6 col-lg-2"><h6>Library</h6><ul class="small">
+        <li><a href="categories.html">All icons</a></li><li><a href="categories.html?cat=technology">Technology</a></li><li><a href="categories.html?cat=business">Business &amp; Office</a></li><li><a href="categories.html?cat=education">Education</a></li><li><a href="categories.html?cat=development">Web Development</a></li></ul></div>
+      <div class="col-6 col-lg-2"><h6>Packs</h6><ul class="small">
+        <li><a href="categories.html?pack=erp">ERP &amp; Billing</a></li><li><a href="categories.html?pack=school">School ERP</a></li><li><a href="categories.html?pack=medical">Hospital &amp; Pathology</a></li><li><a href="categories.html?pack=ui">UI Essentials</a></li><li><a href="categories.html?pack=shop">Shop &amp; Payment</a></li></ul></div>
+      <div class="col-6 col-lg-2"><h6>Your space</h6><ul class="small">
+        <li><a href="favorites.html">Favorites</a></li><li><a href="favorites.html#collections">Collections</a></li><li><a href="favorites.html#recent">Recently viewed</a></li><li><a href="favorites.html#history">Download history</a></li></ul></div>
+      <div class="col-6 col-lg-2"><h6>Guides</h6><ul class="small">
+        <li><a href="about.html#wpf">WPF C# (VS 2010)</a></li><li><a href="about.html#aspnet">ASP.NET C#</a></li><li><a href="about.html#winforms">Windows Forms</a></li><li><a href="about.html#license">License</a></li></ul></div>
+    </div>
+    <hr class="my-4">
+    <div class="d-flex flex-wrap justify-content-between gap-2 small">
+      <span>&copy; <span id="year">2026</span> Ultimate 3D Icon Library &middot; Developed by <b class="text-white">Amit Shekhar Sinha</b> &middot; <b class="text-white">Amrit Tech Soft Pvt Ltd</b></span>
+      <span>Icons &amp; code: MIT License &middot; HTML5 &middot; CSS3 &middot; Bootstrap 5 &middot; JavaScript</span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="assets/vendor/jszip/jszip.min.js" defer></script>
+<script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="assets/js/icon-engine.js"></script>
+<script src="assets/js/icons-set-1.js"></script>
+<script src="assets/js/icons-set-2.js"></script>
+<script src="assets/js/icons-set-3.js"></script>
+<script src="assets/js/favorites.js"></script>
+<script src="assets/js/download.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

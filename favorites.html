@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Favorites & Collections – Ultimate 3D Icon Library</title>
+<meta name="description" content="Your favorite icons, custom collections, recently viewed icons and download history, saved in your browser.">
+<meta name="author" content="Amit Shekhar Sinha - Amrit Tech Soft Pvt Ltd">
+<meta name="theme-color" content="#0B1530">
+<meta property="og:type" content="website">
+<meta property="og:title" content="My Favorites & Collections – Ultimate 3D Icon Library">
+<meta property="og:description" content="Your favorite icons, custom collections, recently viewed icons and download history, saved in your browser.">
+<meta property="og:image" content="assets/images/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('uil.prefs')||'{}');document.documentElement.setAttribute('data-bs-theme',p.theme||'dark');}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/dark-mode.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="favorites">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-lg uil-nav" aria-label="Main navigation">
+  <div class="container container-wide">
+    <a class="navbar-brand" href="index.html"><img src="assets/images/logo.svg" alt="" width="38" height="38"><span>Ultimate 3D Icons<small>ICON LIBRARY</small></span></a>
+    <div class="d-flex align-items-center gap-2 order-lg-3">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light / dark mode"><i class="bi bi-moon-stars"></i></button>
+      <button class="navbar-toggler theme-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list"></i></button>
+    </div>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-lg-3 gap-lg-1">
+        <li class="nav-item"><a class="nav-link" data-nav="home" href="index.html"><i class="bi bi-house"></i> Home</a></li>
+        <li class="nav-item"><a class="nav-link" data-nav="gallery" href="categories.html"><i class="bi bi-grid-3x3-gap"></i> Icons</a></li>
+        <li class="nav-item"><a class="nav-link" data-nav="favorites" href="favorites.html"><i class="bi bi-heart"></i> Favorites <span class="badge rounded-pill bg-danger fav-count d-none" data-fav-count>0</span></a></li>
+        <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html"><i class="bi bi-journal-code"></i> Usage &amp; About</a></li>
+      </ul>
+      <form class="nav-search ms-lg-auto me-lg-2 my-2 my-lg-0" action="categories.html" method="get" role="search">
+        <i class="bi bi-search"></i><input class="form-control" type="search" name="q" placeholder="Search icons…" aria-label="Search icons">
+      </form>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="page-head"><div class="container container-wide">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Favorites</li></ol></nav>
+  <h1>My Favorites &amp; Collections</h1><p>Saved in this browser with LocalStorage &ndash; no account needed. Use Export to back up or move to another PC.</p>
+</div></section>
+<div class="container container-wide py-4">
+  <div class="d-flex flex-wrap gap-2 align-items-center justify-content-between mb-3">
+    <ul class="nav nav-pills fav-tabs gap-1" role="tablist">
+      <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-favorites" type="button" role="tab"><i class="bi bi-heart"></i> Favorites <span class="badge text-bg-light" id="favCount">0</span></button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-collections" type="button" role="tab"><i class="bi bi-collection"></i> Collections <span class="badge text-bg-light" id="collCount">0</span></button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-recent" type="button" role="tab"><i class="bi bi-eye"></i> Recently Viewed <span class="badge text-bg-light" id="recentCount">0</span></button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-history" type="button" role="tab"><i class="bi bi-clock-history"></i> Download History <span class="badge text-bg-light" id="histCount">0</span></button></li>
+    </ul>
+    <div class="d-flex gap-2">
+      <button class="btn btn-soft btn-sm" id="exportData" type="button"><i class="bi bi-box-arrow-down"></i> Export backup</button>
+      <label class="btn btn-soft btn-sm mb-0"><i class="bi bi-box-arrow-in-up"></i> Import<input type="file" id="importData" accept="application/json,.json" hidden></label>
+    </div>
+  </div>
+  <div class="tab-content">
+    <div class="tab-pane fade show active" id="tab-favorites" role="tabpanel">
+      <div class="d-flex gap-2 mb-3" id="favActions"><button class="btn btn-primary btn-sm" id="favZip" type="button"><i class="bi bi-file-zip"></i> Download favorites (ZIP)</button><button class="btn btn-soft btn-sm" id="favClear" type="button"><i class="bi bi-trash"></i> Clear all</button></div>
+      <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-xl-6 g-3 icon-grid" id="favGrid"><div class="spinner-wrap" data-loading><div class="spinner-border text-primary" role="status"><span class="visually-hidden">Loading…</span></div></div></div>
+    </div>
+    <div class="tab-pane fade" id="tab-collections" role="tabpanel">
+      <form class="panel mb-3 d-flex flex-wrap gap-2 align-items-center" id="newColl"><label for="newCollName" class="fw-bold me-2"><i class="bi bi-folder-plus text-primary"></i> New collection</label><input class="form-control" style="max-width:320px" id="newCollName" placeholder="e.g. Jewellery ERP icons" maxlength="60" required><button class="btn btn-primary" type="submit">Create</button></form>
+      <div id="collList"></div>
+    </div>
+    <div class="tab-pane fade" id="tab-recent" role="tabpanel">
+      <div class="mb-3"><button class="btn btn-soft btn-sm" id="recentClear" type="button"><i class="bi bi-trash"></i> Clear list</button></div>
+      <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-xl-6 g-3 icon-grid" id="recentGrid"></div>
+    </div>
+    <div class="tab-pane fade" id="tab-history" role="tabpanel">
+      <div class="mb-3"><button class="btn btn-soft btn-sm" id="histClear" type="button"><i class="bi bi-trash"></i> Clear history</button></div>
+      <div class="panel" id="histList"></div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="uil-footer">
+  <div class="container container-wide">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="brand"><img src="assets/images/logo.svg" alt="">Ultimate 3D Icon Library</div>
+        <p class="mt-3 small mb-0">Your personal icon resource centre: <b class="text-white" data-footer-count>…</b> original icons, each as 3D (12 styles) and normal flat / line icons, ready for HTML / Bootstrap websites, WPF C#, WinForms and ASP.NET C# projects. Free under the MIT license.</p>
+      </div>
+      <div class="col-6 col-lg-2"><h6>Library</h6><ul class="small">
+        <li><a href="categories.html">All icons</a></li><li><a href="categories.html?cat=technology">Technology</a></li><li><a href="categories.html?cat=business">Business &amp; Office</a></li><li><a href="categories.html?cat=education">Education</a></li><li><a href="categories.html?cat=development">Web Development</a></li></ul></div>
+      <div class="col-6 col-lg-2"><h6>Packs</h6><ul class="small">
+        <li><a href="categories.html?pack=erp">ERP &amp; Billing</a></li><li><a href="categories.html?pack=school">School ERP</a></li><li><a href="categories.html?pack=medical">Hospital &amp; Pathology</a></li><li><a href="categories.html?pack=ui">UI Essentials</a></li><li><a href="categories.html?pack=shop">Shop &amp; Payment</a></li></ul></div>
+      <div class="col-6 col-lg-2"><h6>Your space</h6><ul class="small">
+        <li><a href="favorites.html">Favorites</a></li><li><a href="favorites.html#collections">Collections</a></li><li><a href="favorites.html#recent">Recently viewed</a></li><li><a href="favorites.html#history">Download history</a></li></ul></div>
+      <div class="col-6 col-lg-2"><h6>Guides</h6><ul class="small">
+        <li><a href="about.html#wpf">WPF C# (VS 2010)</a></li><li><a href="about.html#aspnet">ASP.NET C#</a></li><li><a href="about.html#winforms">Windows Forms</a></li><li><a href="about.html#license">License</a></li></ul></div>
+    </div>
+    <hr class="my-4">
+    <div class="d-flex flex-wrap justify-content-between gap-2 small">
+      <span>&copy; <span id="year">2026</span> Ultimate 3D Icon Library &middot; Developed by <b class="text-white">Amit Shekhar Sinha</b> &middot; <b class="text-white">Amrit Tech Soft Pvt Ltd</b></span>
+      <span>Icons &amp; code: MIT License &middot; HTML5 &middot; CSS3 &middot; Bootstrap 5 &middot; JavaScript</span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="assets/vendor/jszip/jszip.min.js" defer></script>
+<script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="assets/js/icon-engine.js"></script>
+<script src="assets/js/icons-set-1.js"></script>
+<script src="assets/js/icons-set-2.js"></script>
+<script src="assets/js/icons-set-3.js"></script>
+<script src="assets/js/favorites.js"></script>
+<script src="assets/js/download.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

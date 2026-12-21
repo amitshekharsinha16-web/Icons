@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse 3D Icons – Ultimate 3D Icon Library</title>
+<meta name="description" content="Search and filter original 3D icons by name, category, technology, format and style. Download SVG, PNG, WebP and ICO instantly.">
+<meta name="author" content="Amit Shekhar Sinha - Amrit Tech Soft Pvt Ltd">
+<meta name="theme-color" content="#0B1530">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Browse 3D Icons – Ultimate 3D Icon Library">
+<meta property="og:description" content="Search and filter original 3D icons by name, category, technology, format and style. Download SVG, PNG, WebP and ICO instantly.">
+<meta property="og:image" content="assets/images/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('uil.prefs')||'{}');document.documentElement.setAttribute('data-bs-theme',p.theme||'dark');}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/dark-mode.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="gallery">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-lg uil-nav" aria-label="Main navigation">
+  <div class="container container-wide">
+    <a class="navbar-brand" href="index.html"><img src="assets/images/logo.svg" alt="" width="38" height="38"><span>Ultimate 3D Icons<small>ICON LIBRARY</small></span></a>
+    <div class="d-flex align-items-center gap-2 order-lg-3">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light / dark mode"><i class="bi bi-moon-stars"></i></button>
+      <button class="navbar-toggler theme-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list"></i></button>
+    </div>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-lg-3 gap-lg-1">
+        <li class="nav-item"><a class="nav-link" data-nav="home" href="index.html"><i class="bi bi-house"></i> Home</a></li>
+        <li class="nav-item"><a class="nav-link" data-nav="gallery" href="categories.html"><i class="bi bi-grid-3x3-gap"></i> Icons</a></li>
+        <li class="nav-item"><a class="nav-link" data-nav="favorites" href="favorites.html"><i class="bi bi-heart"></i> Favorites <span class="badge rounded-pill bg-danger fav-count d-none" data-fav-count>0</span></a></li>
+        <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html"><i class="bi bi-journal-code"></i> Usage &amp; About</a></li>
+      </ul>
+      <form class="nav-search ms-lg-auto me-lg-2 my-2 my-lg-0" action="categories.html" method="get" role="search">
+        <i class="bi bi-search"></i><input class="form-control" type="search" name="q" placeholder="Search icons…" aria-label="Search icons">
+      </form>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="page-head"><div class="container container-wide">
+  <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Icons</li></ol></nav>
+  <h1 id="pageTitle">All 3D Icons</h1><p id="pageSub">Every icon is an original design with a transparent background.</p>
+</div></section>
+<div class="container container-wide py-4">
+  <div class="gallery-wrap">
+    <aside class="sidebar desktop-only" aria-label="Categories"><h6>Categories</h6><div id="catList"></div></aside>
+    <div>
+      <div class="toolbar">
+        <div class="d-flex flex-wrap gap-2 align-items-center">
+          <button class="btn btn-soft d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#catOffcanvas" aria-controls="catOffcanvas"><i class="bi bi-list-ul"></i> Categories</button>
+          <form id="searchForm" class="search-box" role="search"><i class="bi bi-search"></i><input id="q" class="form-control" type="search" placeholder="Search 3D Icons, Categories, Technology, Business..." aria-label="Search icons" autocomplete="off"></form>
+          <select id="styleSel" class="form-select w-auto" aria-label="3D style" title="3D style"></select>
+          <select id="sortSel" class="form-select w-auto" aria-label="Sort order" title="Sort"></select>
+        </div>
+        <div id="chips" class="d-flex flex-wrap gap-1 mt-2" role="group" aria-label="Filters"></div>
+        <div class="d-flex flex-wrap gap-3 align-items-center justify-content-between mt-2">
+          <div id="resultInfo" class="result-info" aria-live="polite"></div>
+          <div class="d-flex align-items-center gap-3 flex-wrap">
+            <div class="bg-switch" id="bgBtns" role="group" aria-label="Thumbnail background">
+              <button type="button" class="bg-plain" data-thumbbg="" title="Plain background"></button><button type="button" class="bg-checker" data-thumbbg="bg-checker" title="Transparency grid"></button><button type="button" class="bg-white-p" data-thumbbg="bg-white-p" title="White"></button><button type="button" class="bg-dark-p" data-thumbbg="bg-dark-p" title="Dark"></button>
+            </div>
+            <input type="range" id="sizeRange" min="56" max="140" step="4" class="form-range" style="width:110px" aria-label="Preview size" title="Preview size">
+            <button id="zipBtn" type="button" class="btn btn-primary btn-sm"><i class="bi bi-file-zip"></i> ZIP these icons</button>
+            <button id="clearBtn" type="button" class="btn btn-soft btn-sm"><i class="bi bi-arrow-counterclockwise"></i> Reset</button>
+          </div>
+        </div>
+      </div>
+      <div id="grid" class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-xl-5 row-cols-xxl-6 g-3 icon-grid"><div class="spinner-wrap" data-loading><div class="spinner-border text-primary" role="status"><span class="visually-hidden">Loading…</span></div></div></div>
+      <div id="sentinel" aria-hidden="true"></div>
+      <div class="text-center my-4"><button id="loadMore" type="button" class="btn btn-soft px-4 d-none"><i class="bi bi-plus-circle"></i> Load more icons</button></div>
+    </div>
+  </div>
+</div>
+<div class="offcanvas offcanvas-start" tabindex="-1" id="catOffcanvas" aria-labelledby="catOffcanvasLabel">
+  <div class="offcanvas-header"><h2 class="offcanvas-title h5 fw-800" id="catOffcanvasLabel">Categories</h2><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+  <div class="offcanvas-body" id="catListMobile"></div>
+</div>
+</main>
+<footer class="uil-footer">
+  <div class="container container-wide">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="brand"><img src="assets/images/logo.svg" alt="">Ultimate 3D Icon Library</div>
+        <p class="mt-3 small mb-0">Your personal icon resource centre: <b class="text-white" data-footer-count>…</b> original icons, each as 3D (12 styles) and normal flat / line icons, ready for HTML / Bootstrap websites, WPF C#, WinForms and ASP.NET C# projects. Free under the MIT license.</p>
+      </div>
+      <div class="col-6 col-lg-2"><h6>Library</h6><ul class="small">
+        <li><a href="categories.html">All icons</a></li><li><a href="categories.html?cat=technology">Technology</a></li><li><a href="categories.html?cat=business">Business &amp; Office</a></li><li><a href="categories.html?cat=education">Education</a></li><li><a href="categories.html?cat=development">Web Development</a></li></ul></div>
+      <div class="col-6 col-lg-2"><h6>Packs</h6><ul class="small">
+        <li><a href="categories.html?pack=erp">ERP &amp; Billing</a></li><li><a href="categories.html?pack=school">School ERP</a></li><li><a href="categories.html?pack=medical">Hospital &amp; Pathology</a></li><li><a href="categories.html?pack=ui">UI Essentials</a></li><li><a href="categories.html?pack=shop">Shop &amp; Payment</a></li></ul></div>
+      <div class="col-6 col-lg-2"><h6>Your space</h6><ul class="small">
+        <li><a href="favorites.html">Favorites</a></li><li><a href="favorites.html#collections">Collections</a></li><li><a href="favorites.html#recent">Recently viewed</a></li><li><a href="favorites.html#history">Download history</a></li></ul></div>
+      <div class="col-6 col-lg-2"><h6>Guides</h6><ul class="small">
+        <li><a href="about.html#wpf">WPF C# (VS 2010)</a></li><li><a href="about.html#aspnet">ASP.NET C#</a></li><li><a href="about.html#winforms">Windows Forms</a></li><li><a href="about.html#license">License</a></li></ul></div>
+    </div>
+    <hr class="my-4">
+    <div class="d-flex flex-wrap justify-content-between gap-2 small">
+      <span>&copy; <span id="year">2026</span> Ultimate 3D Icon Library &middot; Developed by <b class="text-white">Amit Shekhar Sinha</b> &middot; <b class="text-white">Amrit Tech Soft Pvt Ltd</b></span>
+      <span>Icons &amp; code: MIT License &middot; HTML5 &middot; CSS3 &middot; Bootstrap 5 &middot; JavaScript</span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="assets/vendor/jszip/jszip.min.js" defer></script>
+<script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="assets/js/icon-engine.js"></script>
+<script src="assets/js/icons-set-1.js"></script>
+<script src="assets/js/icons-set-2.js"></script>
+<script src="assets/js/icons-set-3.js"></script>
+<script src="assets/js/favorites.js"></script>
+<script src="assets/js/download.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

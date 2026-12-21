@@ -1,0 +1,4 @@
+{
+ "_help": "Add your own PNG/SVG icons here, then run: cd tools && npm install && node build.js. See README.md > 'Add new icons'.",
+ "icons": []
+}

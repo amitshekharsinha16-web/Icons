@@ -1,0 +1,159 @@
+{
+ "total": 22,
+ "categories": [
+  {
+   "id": "technology",
+   "name": "Technology & Computer",
+   "bootstrapIcon": "cpu",
+   "folder": "assets/icons/technology",
+   "count": 21
+  },
+  {
+   "id": "business",
+   "name": "Business & Office",
+   "bootstrapIcon": "briefcase",
+   "folder": "assets/icons/business",
+   "count": 19
+  },
+  {
+   "id": "education",
+   "name": "Education & School",
+   "bootstrapIcon": "mortarboard",
+   "folder": "assets/icons/education",
+   "count": 18
+  },
+  {
+   "id": "development",
+   "name": "Web Development",
+   "bootstrapIcon": "code-slash",
+   "folder": "assets/icons/development",
+   "count": 16
+  },
+  {
+   "id": "files",
+   "name": "File & Document",
+   "bootstrapIcon": "file-earmark",
+   "folder": "assets/icons/files",
+   "count": 16
+  },
+  {
+   "id": "communication",
+   "name": "Communication",
+   "bootstrapIcon": "chat-dots",
+   "folder": "assets/icons/communication",
+   "count": 13
+  },
+  {
+   "id": "security",
+   "name": "Security",
+   "bootstrapIcon": "shield-lock",
+   "folder": "assets/icons/security",
+   "count": 13
+  },
+  {
+   "id": "transport",
+   "name": "Transport & Vehicles",
+   "bootstrapIcon": "truck",
+   "folder": "assets/icons/transport",
+   "count": 11
+  },
+  {
+   "id": "medical",
+   "name": "Medical & Healthcare",
+   "bootstrapIcon": "heart-pulse",
+   "folder": "assets/icons/medical",
+   "count": 13
+  },
+  {
+   "id": "ecommerce",
+   "name": "E-Commerce, Payment & Banking",
+   "bootstrapIcon": "cart3",
+   "folder": "assets/icons/ecommerce",
+   "count": 13
+  },
+  {
+   "id": "social",
+   "name": "Social & Emoji",
+   "bootstrapIcon": "emoji-smile",
+   "folder": "assets/icons/social",
+   "count": 13
+  },
+  {
+   "id": "weather",
+   "name": "Weather",
+   "bootstrapIcon": "cloud-sun",
+   "folder": "assets/icons/weather",
+   "count": 10
+  },
+  {
+   "id": "nature",
+   "name": "Nature",
+   "bootstrapIcon": "tree",
+   "folder": "assets/icons/nature",
+   "count": 8
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "bootstrapIcon": "cup-hot",
+   "folder": "assets/icons/food",
+   "count": 7
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "bootstrapIcon": "trophy",
+   "folder": "assets/icons/sports",
+   "count": 7
+  },
+  {
+   "id": "games",
+   "name": "Games",
+   "bootstrapIcon": "controller",
+   "folder": "assets/icons/games",
+   "count": 5
+  },
+  {
+   "id": "music",
+   "name": "Music & Audio",
+   "bootstrapIcon": "music-note-beamed",
+   "folder": "assets/icons/music",
+   "count": 5
+  },
+  {
+   "id": "photography",
+   "name": "Photography & Video",
+   "bootstrapIcon": "camera",
+   "folder": "assets/icons/photography",
+   "count": 5
+  },
+  {
+   "id": "tools",
+   "name": "Tools",
+   "bootstrapIcon": "tools",
+   "folder": "assets/icons/tools",
+   "count": 8
+  },
+  {
+   "id": "interface",
+   "name": "UI, Settings & Navigation",
+   "bootstrapIcon": "grid",
+   "folder": "assets/icons/interface",
+   "count": 35
+  },
+  {
+   "id": "media",
+   "name": "Media Controls",
+   "bootstrapIcon": "play-circle",
+   "folder": "assets/icons/media",
+   "count": 7
+  },
+  {
+   "id": "os",
+   "name": "Operating Systems",
+   "bootstrapIcon": "pc-display",
+   "folder": "assets/icons/os",
+   "count": 5
+  }
+ ]
+}
